@@ -1,0 +1,28 @@
+{
+  "feedback_id": "FB-YYYYMMDD-001",
+  "case_id": "DLR-YYYYMMDD-001",
+  "feedback_date": "ISO-8601 datetime",
+  "actual_result": "",
+  "matched_predictions": [],
+  "missed_predictions": [],
+  "wrong_predictions": [],
+  "possible_error_sources": [
+    "missing_input",
+    "wrong_class_deity",
+    "overweighted_spirit",
+    "ignored_void",
+    "ignored_reality_context",
+    "weak_literature_support",
+    "similar_case_mismatch",
+    "other"
+  ],
+  "rule_updates": [
+    {
+      "rule_id": "",
+      "old_confidence": 0.5,
+      "new_confidence": 0.45,
+      "reason": ""
+    }
+  ],
+  "summary": ""
+}

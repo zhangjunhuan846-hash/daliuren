@@ -1,0 +1,66 @@
+{
+  "case_id": "DLR-20260518-001",
+  "created_at": "2026-05-18T20:00:00+09:00",
+  "topic": {
+    "category": "relationship",
+    "question": "对方是否有继续发展感情的可能？",
+    "background": "示例案例，非真实课盘。",
+    "decision_needed": "是否主动邀约。"
+  },
+  "lesson": {
+    "divination_time": "2026-05-18 申时",
+    "day_ganzhi": "示例",
+    "month_general": "示例",
+    "hour": "申",
+    "void": "示例",
+    "lesson_type": "示例课体",
+    "four_lessons": [],
+    "three_transmissions": [
+      {
+        "stage": "initial",
+        "branch": "示例",
+        "spirit": "六合",
+        "role": "发用"
+      },
+      {
+        "stage": "middle",
+        "branch": "示例",
+        "spirit": "青龙",
+        "role": ""
+      },
+      {
+        "stage": "final",
+        "branch": "示例",
+        "spirit": "天空",
+        "role": ""
+      }
+    ],
+    "heavenly_generals": {},
+    "key_deities": [
+      "六合",
+      "青龙",
+      "天空"
+    ],
+    "notes_from_user": "这是格式示例，不用于实际判断。"
+  },
+  "retrieval": {
+    "queries": [
+      "六合 感情",
+      "青龙 感情",
+      "天空 末传"
+    ],
+    "evidence": []
+  },
+  "analysis": {
+    "class_deity_selection": "示例",
+    "judgement": "示例：存在联系倾向，但末传落空类信息时需降低落实度。",
+    "confidence": "low"
+  },
+  "outcome": {
+    "status": "pending",
+    "actual_result": "",
+    "feedback_date": "",
+    "accuracy_notes": "",
+    "lessons_learned": []
+  }
+}

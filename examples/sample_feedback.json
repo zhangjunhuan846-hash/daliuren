@@ -1,0 +1,26 @@
+{
+  "feedback_id": "FB-20260518-001",
+  "case_id": "DLR-20260518-001",
+  "feedback_date": "2026-05-25T20:00:00+09:00",
+  "actual_result": "对方有联系，但没有进一步明确推进。",
+  "matched_predictions": [
+    "存在联系倾向"
+  ],
+  "missed_predictions": [
+    "没有充分强调推进不足"
+  ],
+  "wrong_predictions": [],
+  "possible_error_sources": [
+    "overweighted_spirit",
+    "ignored_void"
+  ],
+  "rule_updates": [
+    {
+      "rule_id": "R-HARMONY-NOT-ENOUGH",
+      "old_confidence": 0.65,
+      "new_confidence": 0.7,
+      "reason": "六合类吉象在感情占中不能直接等同成事，需要结合末传和空亡。"
+    }
+  ],
+  "summary": "本例支持：吉将显示联系/好感，但落实程度需看末传、空亡和现实行动。"
+}

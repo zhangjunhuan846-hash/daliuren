@@ -1,0 +1,109 @@
+{
+  "created_at": "2026-06-21T11:44:48",
+  "book_dirs": [
+    "resources/books_corrected",
+    "resources/books_raw_md"
+  ],
+  "index_file": "resources/index/book_chunks.jsonl",
+  "books": [
+    {
+      "book_id": "六壬术",
+      "title": "六壬术",
+      "source_file": "resources/books_corrected/六壬术.txt",
+      "chars": 253054,
+      "chunks": 339,
+      "roles": [
+        "六壬文献"
+      ]
+    },
+    {
+      "book_id": "六壬神课大全",
+      "title": "六壬神课大全",
+      "source_file": "resources/books_corrected/六壬神课大全.txt",
+      "chars": 171098,
+      "chunks": 225,
+      "roles": [
+        "总汇古籍",
+        "规则校验",
+        "术语解释"
+      ]
+    },
+    {
+      "book_id": "壬归",
+      "title": "壬归",
+      "source_file": "resources/books_corrected/壬归.txt",
+      "chars": 39658,
+      "chunks": 52,
+      "roles": [
+        "四课三传",
+        "发用判断",
+        "用神取象",
+        "课体解释",
+        "空亡判断"
+      ]
+    },
+    {
+      "book_id": "大六壬心镜",
+      "title": "大六壬心镜",
+      "source_file": "resources/books_corrected/大六壬心镜.txt",
+      "chars": 175367,
+      "chunks": 227,
+      "roles": [
+        "古籍歌诀",
+        "课体解释",
+        "断法原则"
+      ]
+    },
+    {
+      "book_id": "大六壬指南",
+      "title": "大六壬指南",
+      "source_file": "resources/books_corrected/大六壬指南.txt",
+      "chars": 108114,
+      "chunks": 142,
+      "roles": [
+        "分类占断",
+        "占验案例",
+        "用神判断"
+      ]
+    },
+    {
+      "book_id": "大六壬断案疏正",
+      "title": "大六壬断案疏正",
+      "source_file": "resources/books_corrected/大六壬断案疏正.txt",
+      "chars": 315899,
+      "chunks": 416,
+      "roles": [
+        "案例断课",
+        "取象",
+        "应期"
+      ]
+    },
+    {
+      "book_id": "御定六壬直指",
+      "title": "御定六壬直指",
+      "source_file": "resources/books_corrected/御定六壬直指.txt",
+      "chars": 1210658,
+      "chunks": 1586,
+      "roles": [
+        "总汇古籍",
+        "规则校验",
+        "分类占断"
+      ]
+    },
+    {
+      "book_id": "毕法赋",
+      "title": "毕法赋",
+      "source_file": "resources/books_corrected/毕法赋.txt",
+      "chars": 57768,
+      "chunks": 75,
+      "roles": [
+        "毕法规则",
+        "课体规则",
+        "空亡规则",
+        "三传规则"
+      ]
+    }
+  ],
+  "total_books": 8,
+  "total_chunks": 3062
+}

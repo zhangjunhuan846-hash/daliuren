@@ -1,0 +1,54 @@
+{
+  "case_id": "",
+  "question": "",
+  "category": "",
+  "status": "pending",
+  "tool": "",
+  "qike_time": "",
+  "true_solar_time": "",
+  "method": {
+    "type": "",
+    "active_time": "",
+    "report_number": null,
+    "active_hour": "",
+    "change_general": "",
+    "noble_method": "",
+    "deity_type": "",
+    "shehai_type": "",
+    "birth_year": null,
+    "gender": "",
+    "year_life": "",
+    "travel_year": "",
+    "source_image": "",
+    "source_note": ""
+  },
+  "plate": {
+    "year_pillar": "",
+    "month_pillar": "",
+    "day_pillar": "",
+    "hour_pillar": "",
+    "month_general": "",
+    "void": "",
+    "four_lessons": [
+      {
+        "position": "第一课",
+        "text": "",
+        "general": ""
+      }
+    ],
+    "three_transmissions": [
+      {
+        "position": "初传",
+        "branch": "",
+        "general": "",
+        "relation": ""
+      }
+    ],
+    "heavenly_generals": [],
+    "lesson_types": []
+  },
+  "retrieved_evidence": [],
+  "judgement_summary": "",
+  "observation_windows": [],
+  "feedback": []
+}

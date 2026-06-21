@@ -1,0 +1,108 @@
+books:
+  - id: 六壬术
+    title: 六壬术
+    file: resources/books_corrected/六壬术.txt
+    original_pdf: resources/books_scan_pdf/六壬术.pdf
+    ocr_pdf: resources/books_ocr_pdf/六壬术_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: C
+    priority: 3
+    role:
+      - 基础术语
+      - 六壬文献
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。
+  - id: 六壬神课大全
+    title: 六壬神课大全
+    file: resources/books_corrected/六壬神课大全.txt
+    original_pdf: resources/books_scan_pdf/六壬神课大全.pdf
+    ocr_pdf: resources/books_ocr_pdf/六壬神课大全_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: B
+    priority: 3
+    role:
+      - 总汇古籍
+      - 规则校验
+      - 术语解释
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。
+  - id: 壬归
+    title: 壬归
+    file: resources/books_corrected/壬归.txt
+    original_pdf: resources/books_scan_pdf/壬归.pdf
+    ocr_pdf: resources/books_ocr_pdf/壬归_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: B
+    priority: 1
+    role:
+      - 四课三传
+      - 发用判断
+      - 用神取象
+      - 课体解释
+      - 空亡判断
+      - 日干日支关系
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。
+  - id: 大六壬心镜
+    title: 大六壬心镜
+    file: resources/books_corrected/大六壬心镜.txt
+    original_pdf: resources/books_scan_pdf/大六壬心镜.pdf
+    ocr_pdf: resources/books_ocr_pdf/大六壬心镜_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: C
+    priority: 3
+    role:
+      - 古籍歌诀
+      - 课体解释
+      - 断法原则
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。
+  - id: 大六壬指南
+    title: 大六壬指南
+    file: resources/books_corrected/大六壬指南.txt
+    original_pdf: resources/books_scan_pdf/大六壬指南.pdf
+    ocr_pdf: resources/books_ocr_pdf/大六壬指南_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: C
+    priority: 2
+    role:
+      - 分类占断
+      - 占验案例
+      - 用神判断
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。
+  - id: 大六壬断案疏正
+    title: 大六壬断案疏正
+    file: resources/books_corrected/大六壬断案疏正.txt
+    original_pdf: resources/books_scan_pdf/大六壬断案疏正.pdf
+    ocr_pdf: resources/books_ocr_pdf/大六壬断案疏正_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: C
+    priority: 2
+    role:
+      - 案例断课
+      - 取象
+      - 应期
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。
+  - id: 御定六壬直指
+    title: 御定六壬直指
+    file: resources/books_corrected/御定六壬直指.txt
+    original_pdf: resources/books_scan_pdf/御定六壬直指.pdf
+    ocr_pdf: resources/books_ocr_pdf/御定六壬直指_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: C
+    priority: 3
+    role:
+      - 总汇古籍
+      - 规则校验
+      - 分类占断
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。
+  - id: 毕法赋
+    title: 毕法赋
+    file: resources/books_corrected/毕法赋.txt
+    original_pdf: resources/books_scan_pdf/毕法赋.pdf
+    ocr_pdf: resources/books_ocr_pdf/毕法赋_ocr.pdf
+    format: ocr_cleaned_txt
+    quality: C
+    priority: 1
+    role:
+      - 毕法规则
+      - 课体规则
+      - 空亡规则
+      - 三传规则
+    note: OCR/整理文本，正式引用前建议对照原 PDF 或可信版本复核。

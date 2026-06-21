@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Private generated data
+memory/casebook.jsonl
+memory/feedback_log.jsonl
+memory/incoming_cases/*.json
+!memory/incoming_cases/.gitkeep
+
+# Generated logs / intermediates
+resources/logs/
+resources/books_ocr_text/
+resources/books_scan_pdf/
+resources/books_ocr_pdf/
+
+# Optional huge regenerated index; commit only if you want plug-and-play retrieval
+# resources/index/book_chunks.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Private backups
+memory_backups/

@@ -1,0 +1,99 @@
+{
+  "case_id": "DLR-YYYYMMDD-001",
+  "created_at": "ISO-8601 datetime",
+  "topic": {
+    "category": "relationship | study | health | money | career | travel | litigation | lost_item | other",
+    "question": "",
+    "background": "",
+    "decision_needed": ""
+  },
+  "lesson": {
+    "divination_time": "",
+    "day_ganzhi": "",
+    "month_general": "",
+    "hour": "",
+    "void": "",
+    "lesson_type": "",
+    "four_lessons": [
+      {
+        "position": "first",
+        "upper": "",
+        "lower": "",
+        "relation": ""
+      },
+      {
+        "position": "second",
+        "upper": "",
+        "lower": "",
+        "relation": ""
+      },
+      {
+        "position": "third",
+        "upper": "",
+        "lower": "",
+        "relation": ""
+      },
+      {
+        "position": "fourth",
+        "upper": "",
+        "lower": "",
+        "relation": ""
+      }
+    ],
+    "three_transmissions": [
+      {
+        "stage": "initial",
+        "branch": "",
+        "spirit": "",
+        "role": ""
+      },
+      {
+        "stage": "middle",
+        "branch": "",
+        "spirit": "",
+        "role": ""
+      },
+      {
+        "stage": "final",
+        "branch": "",
+        "spirit": "",
+        "role": ""
+      }
+    ],
+    "heavenly_generals": {},
+    "key_deities": [],
+    "notes_from_user": ""
+  },
+  "retrieval": {
+    "queries": [],
+    "evidence": [
+      {
+        "source": "",
+        "chapter_or_entry": "",
+        "quote": "",
+        "paraphrase": "",
+        "evidence_level": "A | B | C | D",
+        "applicability": "",
+        "limitation": ""
+      }
+    ]
+  },
+  "analysis": {
+    "class_deity_selection": "",
+    "four_lessons_analysis": "",
+    "three_transmissions_analysis": "",
+    "generals_analysis": "",
+    "lesson_type_analysis": "",
+    "conflicts": [],
+    "similar_cases": [],
+    "judgement": "",
+    "confidence": "high | medium | low | insufficient"
+  },
+  "outcome": {
+    "status": "unknown | pending | verified | contradicted | partially_verified",
+    "actual_result": "",
+    "feedback_date": "",
+    "accuracy_notes": "",
+    "lessons_learned": []
+  }
+}

@@ -1,0 +1,39 @@
+version: 0.1
+updated_at: 2026-05-19
+
+principles:
+  - id: literature_first
+    name: 文献优先
+    weight: 1.0
+    note: 断课前先检索本地文献库。
+
+  - id: structure_first
+    name: 课盘结构优先
+    weight: 1.0
+    note: 以四课三传、发用、用神、空亡为主轴。
+
+  - id: case_feedback
+    name: 案例反馈修正
+    weight: 0.8
+    note: 根据事后反馈调整相似案例参考权重。
+
+books:
+  毕法赋:
+    priority: 1
+    quality: A_or_B
+    role: 规则纲领
+
+  壬归:
+    priority: 1
+    quality: B
+    role: 四课三传、发用、用神、空亡
+
+  大六壬指南:
+    priority: 2
+    quality: B_or_C
+    role: 分类占断
+
+  大六壬断案疏正:
+    priority: 2
+    quality: B_or_C
+    role: 案例断法

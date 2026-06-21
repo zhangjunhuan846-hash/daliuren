@@ -1,0 +1,21 @@
+{
+  "case_id": "DLR-YYYYMMDD-001",
+  "timestamp": "",
+  "topic_category": "",
+  "question": "",
+  "lesson_signature": {
+    "lesson_type": "",
+    "initial_transmission": "",
+    "middle_transmission": "",
+    "final_transmission": "",
+    "main_spirit": "",
+    "void": "",
+    "class_deity": ""
+  },
+  "judgement_summary": "",
+  "confidence": "",
+  "evidence_sources": [],
+  "outcome_status": "pending",
+  "actual_result": "",
+  "retrospective_notes": ""
+}
